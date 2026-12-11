@@ -1,0 +1,21 @@
+[package]
+name = "p-orden"
+description = "A local board for your open AI coding chats"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+default-run = "p-orden"
+
+[lib]
+name = "p_orden_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+porden-core = { path = "../crates/core" }
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+notify-debouncer-full = "0.8"

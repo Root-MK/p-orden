@@ -1,0 +1,2 @@
+{"type":"session.start","data":{"context":{"cwd":"/home/dev/legacy"}},"id":"e-session.start","parentId":null,"timestamp":"2026-12-01T10:00:00.000Z"}
+{"type":"user.message","data":{"content":"Gammelt fladt format"},"id":"e-user.message","parentId":null,"timestamp":"2026-12-01T10:00:00.000Z"}

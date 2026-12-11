@@ -1,0 +1,2 @@
+{"parentUuid":null,"isSidechain":false,"userType":"external","cwd":"C:\\src\\webapp","sessionId":"x","version":"2.1.0","gitBranch":"main","entrypoint":"cli","type":"user","message":{"role":"user","content":[{"type":"text","text":"  Undersøg langsom opstart\nmed flere linjer"}]},"uuid":"u1","timestamp":"2026-12-01T10:00:00.000Z"}
+{"parentUuid":"u1","cwd":"C:\\src\\webapp","entrypoint":"cli","type":"assistant","message":{"role":"assistant","content":[{"type":"text","text":"Ok."}]},"uuid":"a1","timestamp":"2026-12-01T10:00:05.000Z"}

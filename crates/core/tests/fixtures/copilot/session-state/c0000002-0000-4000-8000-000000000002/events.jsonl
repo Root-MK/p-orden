@@ -1,0 +1,3 @@
+{"type":"session.start","data":{"sessionId":"c0000002-0000-4000-8000-000000000002","context":{"cwd":"/home/dev/src/webapp"}},"id":"e-session.start","parentId":null,"timestamp":"2026-12-01T10:00:00.000Z"}
+{"type":"assistant.turn_start","data":{},"id":"e-assistant.turn_start","parentId":null,"timestamp":"2026-12-01T10:00:00.000Z"}
+{"type":"user.message","data":{"content":"Opdatér README med\nnye trin","attachments":[]},"id":"e-user.message","parentId":null,"timestamp":"2026-12-01T10:00:00.000Z"}

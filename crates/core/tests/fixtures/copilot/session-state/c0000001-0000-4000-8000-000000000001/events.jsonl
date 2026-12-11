@@ -1,0 +1,2 @@
+{"type":"session.start","data":{"sessionId":"c0000001-0000-4000-8000-000000000001","version":1,"producer":"copilot-agent","copilotVersion":"1.0.54","startTime":"2026-12-01T10:00:00.000Z","context":{"cwd":"/home/dev/src/other"}},"id":"e-session.start","parentId":null,"timestamp":"2026-12-01T10:00:00.000Z"}
+{"type":"user.message","data":{"content":"refaktorér importen","transformedContent":"x"},"id":"e-user.message","parentId":null,"timestamp":"2026-12-01T10:00:00.000Z"}

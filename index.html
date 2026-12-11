@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>p-orden</title>
+</head>
+<body>
+<header class="bar">
+  <span class="mark">p<i>-</i>orden</span>
+  <span class="count" id="count" aria-live="polite"></span>
+  <span class="sp"></span>
+  <button class="btn pri" id="addBox" type="button">+ Kasse</button>
+  <button class="btn" id="tidyAll" type="button">Ryd op</button>
+  <button class="btn icon" id="theme" type="button" aria-label="Tema"></button>
+  <button class="btn icon" id="settings" type="button" aria-label="Indstillinger">⚙</button>
+</header>
+<div class="hint" id="hint">Træk kort og kasser rundt. Højreklik på et kort for status. Dobbeltklik for navn, subtag og kommentar. Højreklik på en kasse, eller tryk ⋯, for at sortere og stille kortene op. "Ryd op" ordner hele boardet.</div>
+<main class="wrap" id="wrap"><div class="canvas" id="canvas"></div></main>
+<div class="menu" id="menu" role="menu"></div>
+<div class="veil" id="veil"><form class="sheet" id="sheet"></form></div>
+<div class="toast" id="toast" role="status"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
